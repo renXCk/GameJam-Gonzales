@@ -10,8 +10,9 @@ A third-person 3D parkour chase for Windows. You play Rudolph and sprint, slide 
 
 ## Playing
 
-- **Built game:** run `Builds/Windows/RudolphTheRedNosed.exe`.
+- **Built game:** the Windows build is not stored in this repository. Unzip `RudolphTheRedNosed-Windows.zip` and run `RudolphTheRedNosed.exe`, or build it yourself with **Rudolph ▸ Build Windows Player** (output: `Builds/Windows/RudolphTheRedNosed.exe`).
 - **In the editor:** open `Assets/Scenes/MainMenu.unity` and press Play.
+- **Play length:** about 4 minutes for a player who knows the route on Normal, and over 5 minutes on Hard. First-time players take longer.
 
 **Controls:**
 
@@ -80,4 +81,14 @@ Zip the contents of `Builds/Windows/`, **leaving out** the folder ending in `_Bu
 
 ## Credits and assets
 
-All code, models (built from Unity primitives and generated meshes) and audio (synthesised at runtime, with original melodies) were made for this project. There are no third-party art, music or sound assets. The only packages used are Unity Registry packages that ship with the project template.
+All code, models (built from Unity primitives and generated meshes) and audio (synthesised at runtime, with original melodies) were made for this project. There are no third-party art, music or sound assets and no Asset Store content.
+
+The game uses these Unity Registry packages:
+
+| Package | Version | Used for |
+|---|---|---|
+| Universal Render Pipeline | 17.3.0 | Rendering, URP Lit materials, post-processing |
+| Input System | 1.18.0 | Player controls and menu navigation |
+| Unity UI (uGUI) | 2.0.0 | Menus, HUD, settings and results screens |
+
+Other packages from the Unity 3D project template are installed but not used by the game.
